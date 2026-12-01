@@ -110,17 +110,14 @@ p { margin: 0; }
 .btn--solid { background: var(--cupola); border-color: var(--cupola); color: #fff; }
 .btn--solid:hover { background: var(--cupola-dark); border-color: var(--cupola-dark); color: #fff; }
 
-/* La foto tiene bandas negras arriba y abajo: se recorta sobre el rostro */
+/* Retrato en color sobre fondo azul: recorte vertical centrado en el rostro */
 .hero__photo { margin: 0; position: relative; }
 .hero__crop { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--ink); }
 .hero__photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 57% 40%;
-  transform: scale(1.55);
-  transform-origin: 57% 36%;
-  filter: grayscale(1) contrast(1.05);
+  object-position: 50% 30%;
 }
 .hero__photo::after {
   content: "";

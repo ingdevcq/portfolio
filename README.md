@@ -8,7 +8,8 @@ Ingeniero de software backend Java y DevOps en Cuenca, Ecuador: experiencia, pro
 
 - `index.html`: el contenido de la página.
 - `css/site.css`: los estilos (tipografía IBM Plex y paleta azul).
-- `images/foto.jpeg`: la foto de perfil.
+- `images/foto-perfil.jpg`: la foto de perfil (800 × 800 px).
+- `cv/Christian_Quinde_CV.pdf`: el CV descargable (sin teléfono).
 
 Es HTML y CSS estático: no necesita compilación. Para verla en local:
 
