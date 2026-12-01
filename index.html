@@ -1,339 +1,260 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<html lang="es">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Portfolio</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
-    <link href="css/custom.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christian Quinde | Ingeniero de software backend Java y DevOps</title>
+  <meta name="description" content="Ingeniero de software en Cuenca, Ecuador. Más de 7 años desarrollando sistemas de tarjetas para banca con Java, Quarkus, Spring Boot y SQL Server, y automatizando despliegues con Docker, Kubernetes y CI/CD. Disponible para trabajo remoto.">
+  <meta property="og:title" content="Christian Quinde | Backend Java y DevOps">
+  <meta property="og:description" content="Sistemas de tarjetas para banca con Java, Quarkus y SQL Server. Despliegues con Docker, Kubernetes y CI/CD. Cuenca, Ecuador. Trabajo remoto.">
+  <meta property="og:image" content="https://ingdevcq.github.io/portfolio/images/foto.jpeg">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
-    </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
-        </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">Acerca de mi</a>
-            </li>
-            <li>
-                <a href="#experience">Experiencia</a>
-            </li>
-            <li>
-                <a href="#education">Educación</a>
-            </li>
-            <li>
-                <a href="#projects">Proyectos</a>
-            </li>
-            <li>
-                <a href="#skills">Habilidades</a>
-            </li>
-            <li>
-                <a href="#contact">Contacto</a>
-            </li>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="topbar__name" href="#inicio">Christian Quinde</a>
+      <nav aria-label="Secciones">
+        <ul class="topbar__nav">
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#formacion">Formación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
         </ul>
-    </header>
-    <!-- End header -->
-
-    <div id="lead" class="header">
-        <div>
-            <div class="wave"></div>
-            <div class="wave"></div>
-            <div class="wave"></div>
-        </div>
-        <div id="lead-content">
-            <h1>Christian Quinde</h1>
-            <h2>Software Engineer</h2>
-            <a href="#" class="btn-rounded-white">Descargar Resumen</a>
-        </div>
-        <!-- End #lead-content -->
-
-        <div id="lead-overlay"></div>
-
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
-        </div>
-        <!-- End #lead-down -->
+      </nav>
     </div>
-    <!-- End #lead -->
+  </header>
 
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 text-center">
-                    <h2 class="heading">Acerca de mi</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-3">
-                    <!-- Foto a la izquierda -->
-                    <img src="images/foto.jpeg" alt="Foto de perfil" class="img-fluid rounded-circle" class="rounded-circle" style="width: 200px; height: auto;  border-radius: 20%;" >
-                </div>
-                <div class="col-md-9">
-                    <p>
-                        Soy un apasionado desarrollador de software con experiencia en el desarrollo de aplicaciones de
-                        escritorio, web y móviles. Mi objetivo es crear soluciones tecnológicas innovadoras que impulsen
-                        el cambio y mejoren la vida de las personas.
-                    </p>
-                    <p>
-                        Me considero un desarrollador Full Stack ya que en el transcurso de mi vida profesional me ha
-                        tocado realizar desarrollos tanto como frontend como de backend.
-                    </p>
-                    <p>
-                        A lo largo de mi vida como desarrollador he podido arquirir conocimiento en el desarrollo
-                        frontend utilizando tecnologías como: HTML, CSS, Typescript y JavaScript; frameworks como .Net,
-                        Angular y Flutter.
-                        Además de ello puedo comentar que en desarrollo backend he podido adquirir conocimiento en
-                        lenguajes como: Java, c#, php y python básico; frameworks como Spring Boot y Quarkus
-                        También cuento con experiencia en el diseño de bases de datos y en la integración de APIs.
-                    </p>
-                </div>
-            </div>
+  <main id="contenido">
+    <section class="hero wrap" id="inicio" aria-labelledby="nombre">
+      <div class="hero__text">
+        <h1 id="nombre" class="hero__name">Christian<br>Quinde</h1>
+        <p class="hero__role">Ingeniero de software backend Java y DevOps</p>
+        <p class="hero__lead">
+          Desde 2019 desarrollo y mantengo los sistemas de tarjetas de crédito y débito de Banco del Austro:
+          microservicios en Java, procesos masivos en SQL Server y la emisión de unos 90&nbsp;000 estados de cuenta por ciclo.
+          Con el Máster en DevOps llevé esa experiencia a la entrega automatizada: contenedores, Kubernetes y pipelines de CI/CD.
+        </p>
+        <p class="hero__where">Cuenca, Ecuador (GMT-5). Disponible para trabajo remoto con equipos de Latinoamérica y España.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="https://www.linkedin.com/in/christian-quinde-t-87767147/" rel="noopener" target="_blank">Escríbeme en LinkedIn</a>
+          <a class="btn" href="https://github.com/Christqnd" rel="noopener" target="_blank">Ver mi GitHub</a>
         </div>
-    </div>
-    <!-- End #about -->
+      </div>
+      <figure class="hero__photo">
+        <div class="hero__crop">
+          <img src="images/foto.jpeg" alt="Retrato de Christian Quinde" width="1037" height="950">
+        </div>
+      </figure>
+    </section>
 
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experiencia</h2>
-        <div id="experience-timeline">
-            <div data-date="Agosto 2019 – Actualidad">
-                <h3>Banco del Austro</h3>
-                <h4>Ingeniero de Desarrollo 1 - Senior (Full Time)</h4>
-                <p>
-                    Ingeniero de desarrollo Senior, en el área de Tarjetas de Crédito.
-                    Mantenimiento de procesos almacenados en Sql Server para el Core de tarjetas de crédito, de igual
-                    forma a los componentes y pantallas de aplicativo principal que usa de front de servicios del banco.
-                    Actualización de fuentes realizadas en c# y .Net aplicando buenas practicas en codificación y
-                    eliminando vulnerabilidades sobres las mismas.
-                    Generación de nuevas APIS servicios REST como también SOAP en tecnologias como java, c# y frameworks
-                    como Quarkus y .Net
-                </p>
+    <section class="section wrap" id="experiencia" aria-labelledby="t-exp">
+      <div class="section__head">
+        <h2 id="t-exp">Experiencia</h2>
+        <p class="section__intro">Más de 7 años desarrollando software, la mayor parte en banca.</p>
+      </div>
+
+      <div class="ledger">
+        <div class="ledger__head" aria-hidden="true">
+          <span>Periodo</span><span>Puesto y resultados</span><span>Tecnologías</span>
+        </div>
+        <ol class="ledger__rows">
+          <li class="entry">
+            <p class="entry__period"><time datetime="2022-04">abr 2022</time> – hoy</p>
+            <div class="entry__body">
+              <h3>Ingeniero de Desarrollo Senior</h3>
+              <p class="entry__org">Banco del Austro, Cuenca. Área de tarjetas de crédito y débito.</p>
+              <ul>
+                <li>Aseguré la emisión de unos 90&nbsp;000 estados de cuenta por ciclo: diagnostiqué y corregí en producción un error de clave duplicada que detenía la generación masiva, y optimicé sus procesos batch.</li>
+                <li>Desarrollo microservicios REST en Java con Quarkus y Spring Boot que exponen servicios al front bancario, con despliegue automatizado.</li>
+                <li>Diseñé un servicio reutilizable de consulta de vencimiento de tarjetas de débito sobre el sistema de gestión de tarjetas, que elimina consultas duplicadas entre aplicaciones.</li>
+                <li>Construí procedimientos almacenados con CTE recursivas que reconstruyen la cadena completa de renovaciones de una tarjeta de crédito.</li>
+                <li>Resuelvo incidentes de producción en IIS y mantengo aplicaciones en C#, Visual Basic, Flutter y OutSystems.</li>
+              </ul>
             </div>
-
-            <div data-date="September 2017 – Agosto 2018">
-                <h3>Corporación de Tecnologías de la Información Cuatro Ríos</h3>
-                <h4>Desarrollador de software (Half time)</h4>
-                <p>
-                    Desarrollo de componentes de Software para aplicativo BPM Cobus Software, realizando integraciones
-                    de nuevos componentes visuales desarrollados con javascript, css y html.
-                    Actualizaciones y modificaciones de clases y recursos en c# y .Net
-                </p>
+            <ul class="entry__stack" aria-label="Tecnologías">
+              <li>Java</li><li>Quarkus</li><li>Spring Boot</li><li>SQL Server</li><li>C#</li><li>IIS</li><li>OutSystems</li>
+            </ul>
+          </li>
+          <li class="entry">
+            <p class="entry__period"><time datetime="2022-01">ene 2022</time> – hoy</p>
+            <div class="entry__body">
+              <h3>Desarrollador full stack freelance</h3>
+              <p class="entry__org">Remoto, a tiempo parcial. Clubes de fútbol y gestión de estadios.</p>
+              <ul>
+                <li>Desarrollo aplicaciones web en Angular y móviles en Flutter.</li>
+                <li>Publico microservicios Spring Boot en Microsoft Azure con pipelines de CI/CD automatizados.</li>
+              </ul>
             </div>
-
-            <div data-date="September 2015 – September 2016">
-                <h3>Centro de Nivelación Gauss</h3>
-                <h4>Tutor</h4>
-                <p>
-                    Tutor de enseñanza en materias como matemáticas, fisica, geometria y algebra
-                </p>
+            <ul class="entry__stack" aria-label="Tecnologías">
+              <li>Spring Boot</li><li>Angular</li><li>Flutter</li><li>Azure</li><li>CI/CD</li>
+            </ul>
+          </li>
+          <li class="entry">
+            <p class="entry__period"><time datetime="2019-08">ago 2019</time> – <time datetime="2022-03">mar 2022</time></p>
+            <div class="entry__body">
+              <h3>Ingeniero de Desarrollo</h3>
+              <p class="entry__org">Banco del Austro, Cuenca.</p>
+              <ul>
+                <li>Automaticé cargas e integraciones de datos con Talend Open Studio, lo que ahorró unas 24 horas de trabajo manual por semana.</li>
+                <li>Implementé procedimientos almacenados en SQL Server y componentes en C#, Visual Basic y Java para procesos bancarios.</li>
+              </ul>
             </div>
-
-            <div data-date="Enero 2014 – Febrero 2014">
-                <h3>Consejo Nacional Electoral del Ecuador</h3>
-                <h4>Soporte técnico superior</h4>
-                <p>
-                    Soporte a máquinas de voto electrónico en la ciudad de Cuenca-Ecuador, transferencia de resultados
-                    finales por canal seguro y encriptado.
-                </p>
+            <ul class="entry__stack" aria-label="Tecnologías">
+              <li>SQL Server</li><li>Talend</li><li>C#</li><li>Java</li>
+            </ul>
+          </li>
+          <li class="entry">
+            <p class="entry__period"><time datetime="2017-09">sep 2017</time> – <time datetime="2018-08">ago 2018</time></p>
+            <div class="entry__body">
+              <h3>Programador Junior</h3>
+              <p class="entry__org">COBUS Software (Cuatro Ríos Tecnologías), Cuenca.</p>
+              <ul>
+                <li>Desarrollé componentes en C#, JavaScript, HTML y CSS para la plataforma BPM Cobus y aplicaciones web de clientes.</li>
+              </ul>
             </div>
-        </div>
-    </div>
-    <!-- End #experience -->
+            <ul class="entry__stack" aria-label="Tecnologías">
+              <li>C#</li><li>.NET</li><li>JavaScript</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-    <div id="education">
-        <h2 class="heading">Educación</h2>
+    <section class="section wrap" id="proyectos" aria-labelledby="t-proy">
+      <div class="section__head">
+        <h2 id="t-proy">Proyectos</h2>
+        <p class="section__intro">Un proyecto de máster, uno para un cliente y los repositorios públicos que mejor muestran cómo trabajo.</p>
+      </div>
 
-        <div class="education-block">
-            <h3>UNIR-Universidad Internacional de La Rioja</h3>
-            <span class="education-date">2024</span>
-            <h4>Máster Universitario en Desarrollo y Operaciones (DEVOPS)</h4>
+      <article class="project project--lead">
+        <div class="project__meta">
+          <p>Trabajo Fin de Máster, 2025</p>
+          <p>En coautoría</p>
         </div>
-        <div class="education-block">
-            <h3>UNIR-Universidad Internacional de La Rioja</h3>
-            <span class="education-date">2024</span>
-            <h4>Programa Superior Universitario en Inteligencia Artificial para Desarrollo de Software y DevOps</h4>
+        <div class="project__body">
+          <h3>Estándar de despliegue Kubernetes multinube e híbrido con GitOps</h3>
+          <p>Una forma uniforme de desplegar aplicaciones en Kubernetes tanto en la nube (AWS EKS) como en local (Kind). La infraestructura se define como código con Terraform, con el estado guardado en GitLab; los pipelines de GitLab CI/CD se reparten en cinco repositorios; ArgoCD sincroniza los despliegues y Prometheus y Grafana dan la observabilidad.</p>
+          <p class="project__stack">Kubernetes, AWS EKS, Kind, Terraform, GitLab CI/CD, ArgoCD, Prometheus, Grafana</p>
+          <p class="project__note">Repositorio privado.</p>
         </div>
-        <div class="education-block">
-            <h3>Universidad de Cuenca - (Cuenca - Ecuador)</h3>
-            <span class="education-date">2018</span>
-            <h4>Ingeniero en Sistemas</h4>
-        </div>
-        <!-- End .education-block -->
+      </article>
 
-        <div class="education-block">
-            <h3>Colegio Experimental Manuel J. Calle (Cuenca - Ecuador)</h3>
-            <span class="education-date">2010</span>
-            <h4>Fisico Matemático</h4>
+      <article class="project">
+        <div class="project__meta"><p>Proyecto freelance</p></div>
+        <div class="project__body">
+          <h3>Control de abonados del Club Deportivo Cuenca</h3>
+          <p>Registro y carga de abonados, vista de puestos libres y ocupados y bloqueo de abonados desde una aplicación web, más una aplicación móvil que registra el ingreso al estadio.</p>
+          <p class="project__stack">Spring Boot, Angular, Flutter</p>
+          <p class="project__note">Código privado del cliente.</p>
         </div>
-        <!-- End .education-block -->
-    </div>
-    <!-- End #education -->
+      </article>
 
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Proyectos</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/projects2.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Abonado DepCue</h3>
-                        <p>
-                            Software para control y registro de abonados del Club Deportivo Cuenca, permitiendo
-                            resitringir a los usuario una vez ingresado al establecimiento. Cuenta con:
-                        <ul>
-                            <li>
-                                Un aplicativo web que permite el registro o carga de abonados, visualización de puestos
-                                libres u ocupados, bloqueo de usuarios o abonados. Este sistema esta esarrollado en
-                                Sprint Boot(backend) y Angular(frontend)
-                            </li>
-                            <li>
-                                Un aplicativo movil que permite el registro de ingreso al establecimiento. Se encuentra
-                                desarrollado en Flutter-Dart
-                            </li>
-                        </ul>
-                        </p>
-                        <a href="https://gitlab.com/bryamrepo/front-admin-inchas">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/projects2.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>Parkingo (En Curso)</h3>
-                        <p>
-                            Sistema que permitirá el registro de vehiculos a un parqueadero, el mismo generará un Qr que
-                            permite el ingreso a multiparqueaderos a nivel nacional o mundial
-                        </p>
-                        <a href="https://github.com/Christqnd/Parqueadero">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-            </div>
+      <article class="project">
+        <div class="project__meta"><p>Repositorio público</p></div>
+        <div class="project__body">
+          <h3>API de gestión de parqueaderos</h3>
+          <p>API REST para empresas de parqueaderos: puertas de entrada y salida, usuarios, vehículos y facturación por tiempo de estacionamiento, con consultas de vehículos activos por usuario.</p>
+          <p class="project__stack">Java 11, Spring Boot, Spring Data JPA, PostgreSQL</p>
+          <p class="project__links"><a href="https://github.com/Christqnd/parking-api-springboot" rel="noopener" target="_blank">Ver el código</a></p>
         </div>
-    </div>
-    <!-- End #projects -->
+      </article>
 
-    <div id="skills">
-        <h2 class="heading">Habilidades</h2>
-        <ul>
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>Node.js</li>
-            <li>AngularJs</li>
-            <li>React</li>
-            <li>Java</li>
-            <li>C</li>
-            <li>C#</li>
-            <li>C++</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>Spring Boot</li>
-            <li>Quarkus</li>
-            <li>.Net</li>
-            <li>Ansible</li>
-            <li>Puppet</li>
-            <li>Chef</li>
-            <li>Terraform</li>
-            <li>Vagrant</li>
-            <li>Packer</li>
-            <li>AWS</li>
-            <li>Azure</li>
-            <li>ElasticSearch</li>
-            <li>Sql Server</li>
-            <li>Postgresql</li>
+      <article class="project">
+        <div class="project__meta"><p>Máster en DevOps, 2025</p></div>
+        <div class="project__body">
+          <h3>Aplicación de tres capas, de Docker Compose a Kubernetes</h3>
+          <p>Una API en Quarkus, un frontend en Angular y PostgreSQL. Primero se levanta con Docker Compose y un Dockerfile multietapa que compila dentro del contenedor; después se despliega en Kubernetes con Deployments, Services, un volumen persistente y Secrets.</p>
+          <p class="project__stack">Quarkus, Angular, PostgreSQL, Docker, Kubernetes</p>
+          <p class="project__links">
+            <a href="https://github.com/Christqnd/act2_contenedores" rel="noopener" target="_blank">Versión Docker Compose</a>
+            <a href="https://github.com/Christqnd/act3_contenedores" rel="noopener" target="_blank">Versión Kubernetes</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__meta"><p>Máster en DevOps, 2025</p></div>
+        <div class="project__body">
+          <h3>Pipeline de integración continua con Jenkins</h3>
+          <p>Construye la imagen y ejecuta pruebas unitarias, de API y de extremo a extremo con Cypress, todo en contenedores, y publica los reportes. Incluye análisis con pylint, cobertura y SonarQube, y pruebas de seguridad con OWASP ZAP y de carga con JMeter.</p>
+          <p class="project__stack">Jenkins, Docker, pytest, Cypress, SonarQube, OWASP ZAP, JMeter</p>
+          <p class="project__links"><a href="https://github.com/Christqnd/act3_ent_int_ent_cont" rel="noopener" target="_blank">Ver el código</a></p>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project__meta"><p>Repositorio público</p></div>
+        <div class="project__body">
+          <h3>Chat en tiempo real</h3>
+          <p>Servidor de chat en Java puro con sockets e hilos, un puente WebSocket implementado a mano y un cliente web en Angular.</p>
+          <p class="project__stack">Java, WebSocket, Angular</p>
+          <p class="project__links"><a href="https://github.com/Christqnd/chat-ia" rel="noopener" target="_blank">Ver el código</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section wrap" id="habilidades" aria-labelledby="t-hab">
+      <div class="section__head">
+        <h2 id="t-hab">Habilidades</h2>
+        <p class="section__intro">Lo que uso en producción y en mis proyectos.</p>
+      </div>
+      <dl class="skills">
+        <div><dt>Backend</dt><dd>Java, Quarkus, Spring Boot, APIs REST y SOAP, microservicios, C#, .NET, Visual Basic</dd></div>
+        <div><dt>Datos</dt><dd>SQL Server (procedimientos almacenados, CTE recursivas, procesos batch), PostgreSQL, Talend Open Studio</dd></div>
+        <div><dt>DevOps y cloud</dt><dd>Docker, Kubernetes (AWS EKS, Kind), Terraform, ArgoCD, GitLab CI/CD, Jenkins, Prometheus, Grafana, Azure</dd></div>
+        <div><dt>Frontend y móvil</dt><dd>Angular, TypeScript, JavaScript, Flutter, OutSystems</dd></div>
+        <div><dt>Forma de trabajo</dt><dd>Clean Code, principios SOLID, patrones de diseño, Scrum, Gitflow</dd></div>
+        <div><dt>Idiomas</dt><dd>Español nativo. Inglés: lectura técnica intermedia, en formación activa para conversación.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section wrap" id="formacion" aria-labelledby="t-form">
+      <div class="section__head">
+        <h2 id="t-form">Formación</h2>
+      </div>
+      <div class="studies">
+        <ul class="studies__main">
+          <li><span class="studies__year">2024–2025</span><span><strong>Máster Universitario en Desarrollo y Operaciones (DevOps)</strong><br>Universidad Internacional de La Rioja (UNIR)</span></li>
+          <li><span class="studies__year">2024–2025</span><span><strong>Programa Superior en Inteligencia Artificial para Desarrollo de Software y DevOps</strong><br>Universidad Internacional de La Rioja (UNIR)</span></li>
+          <li><span class="studies__year"></span><span><strong>Ingeniería de Sistemas</strong><br>Universidad de Cuenca</span></li>
         </ul>
-    </div>
-    <!-- End #skills -->
-
-    <div id="contact">
-        <h2>Contactame</h2>
-        <div id="contact-form">
-            <form method="POST" action="https://formspree.io/email@email.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
+        <div class="studies__certs">
+          <h3>Certificaciones y cursos</h3>
+          <ul>
+            <li>Arquitectura de software moderna: DDD, eventos y microservicios (2024)</li>
+            <li>DevOps con Docker, Jenkins, Kubernetes, Git y GitFlow (2024)</li>
+            <li>Principios SOLID, Clean Code y patrones de diseño (2023)</li>
+            <li>Programación con Java Standard, Telefónica Educación Digital (2021)</li>
+            <li>Scrum Master Professional Certificate, CertiProf (2020)</li>
+          </ul>
         </div>
-        <!-- End #contact-form -->
-    </div>
-    <!-- End #contact -->
+      </div>
+    </section>
 
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; <span id="current-year">2024</span> CHRISTIAN QUINDE T.
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/Christqnd" target="_blank"><i class="fa fa-github"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://gitlab.com/christian.quindet" target="_blank"><i class="fa fa-gitlab"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://stackoverflow.com/" target="_blank"><i class="fa fa-stack-overflow"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/christian-quinde-t-87767147/" target="_blank"><i
-                                    class="fa fa-linkedin" aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.facebook.com/" target="_blank"><i class="fa fa-facebook"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://twitter.com/" target="_blank"><i class="fa fa-twitter"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <!-- <li>
-                            <a href="https://plus.google.com/" target="_blank"><i class="fa fa-google-plus"
-                                    aria-hidden="true"></i></a>
-                        </li> -->
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
+    <section class="section section--contact wrap" id="contacto" aria-labelledby="t-cont">
+      <h2 id="t-cont">¿Buscas a alguien para tu equipo backend o de plataforma?</h2>
+      <p>Busco una posición estable y remota. La forma más rápida de contactarme es LinkedIn.</p>
+      <ul class="contact">
+        <li><a href="https://www.linkedin.com/in/christian-quinde-t-87767147/" rel="noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/Christqnd" rel="noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://gitlab.com/christian.quindet" rel="noopener" target="_blank">GitLab</a></li>
+      </ul>
+    </section>
+  </main>
 
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+  <footer class="footer wrap">
+    <p>© <span id="anio">2026</span> Christian Quinde.</p>
+  </footer>
+
+  <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
 </body>
-
 </html>
