@@ -195,6 +195,8 @@ p { margin: 0; }
 .project--lead h3 { font-size: var(--step-2); color: #fff; }
 .project--lead .project__stack { color: #9fc0f2; }
 .project--lead .project__note { color: #aab6cc; }
+.project--lead .project__links a { color: #9fc0f2; }
+.project--lead .project__links a:hover { color: #ffffff; }
 
 /* Habilidades */
 .skills { margin: 0; display: grid; gap: 0; }
